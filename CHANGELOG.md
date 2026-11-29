@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.9.1 - 2026-11-29
+Changes requested by the Tessera store review. Nothing changes in how the tile looks or works.
+- Renamed to **Energy flow plus** (plugin and tile name in en.json, de.json and the README) so it no longer clashes with the listed Energy flow plugin.
+- The component is renamed so both plugins can be on one screen: folder `components/energy_flow_plus/`, namespace `esphome::energy_flow_plus`, class `EnergyFlowPlus`, key `energy_flow_plus:`, sensor ids `energy_flow_plus_*`, log tag `energy_flow_plus`.
+- Fix: the solar and grid symbols were missing, because two icon codepoints are not in Tessera's set. Now `solar-power` (0xF0A72) and `transmission-tower` (0xF0D3E).
+- English screens and editor are English now: "Grid" instead of "Netz", "Storage 2" instead of "Speicher2". German stays in de.json.
+- Store image is `store.png` in lower case and under 1024 KB, and its texts are English now.
+- README names the boards it was tested on (Waveshare 7 inch, Guition 4 inch).
+- The default sensors are names no real entity has, so a sensor that was not chosen shows `--` instead of a real, wrong value.
+- The raw sensor values go to the log at DEBUG instead of INFO (every 10 seconds, tag `energy_flow_plus`).
+- Tile memory raised from 6500 to 9000 bytes for the largest setting.
+- Version number and release tag are the same now (0.9.1). The earlier 0.9 beta had manifest version 0.8.1.
+
 ## 0.8.1 - 2026-11-09
 - Ready for publishing: neutral example sensors as defaults, new README, maintainer set.
 

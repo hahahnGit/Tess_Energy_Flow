@@ -1,7 +1,7 @@
-# Manifest of the energy_flow_plus plugin. No code and no words: every name, label and hint is a key into
+# Manifest of the energy_flow_plus plugin (Energy flow plus). No code and no words: every name, label and hint is a key into
 # translations/<language>.json, part "app".
 id: energy_flow_plus
-version: 0.8.1
+version: 0.9.1
 api: "0.7"
 icon: lightbulb          # must be from Tessera's icon set; tools/check.py tells you if another name fits better
 maintainer: hahahnGit
@@ -41,7 +41,7 @@ tiles:
     name: tile_name
     icon: lightbulb
     sizes: { min: 1x1, max: 4x3 }
-    memory: 6500
+    memory: 9000
     options:
       - { id: max_power,      kind: number, min: 500, max: 20000, step: 100, unit: W, default: 2000, label: opt_max_power, hint: opt_max_power_hint }
       - { id: invert_grid,    kind: toggle, default: true,  label: opt_invert_grid,    hint: opt_invert_grid_hint }

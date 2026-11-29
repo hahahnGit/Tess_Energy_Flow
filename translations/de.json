@@ -14,9 +14,9 @@
     "grid": "Netz"
   },
   "app": {
-    "name": "Energiefluss",
+    "name": "Energiefluss Plus",
     "summary": "Solar, Netz, Batterie, Haus und Verbraucher mit animierten Flusspunkten, wie die power-flow-card-plus.",
-    "tile_name": "Energiefluss",
+    "tile_name": "Energiefluss Plus",
     "in_solar": "Sensor Solarleistung",
     "in_grid": "Sensor Netzleistung",
     "in_grid_hint": "Leistung in W. Welches Vorzeichen Einspeisung bedeutet, steht in den Optionen der Kachel.",
