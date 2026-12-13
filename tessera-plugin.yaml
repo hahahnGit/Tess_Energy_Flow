@@ -1,7 +1,7 @@
 # Manifest of the energy_flow_plus plugin (Energy flow plus). No code and no words: every name, label and hint is a key into
 # translations/<language>.json, part "app".
 id: energy_flow_plus
-version: 0.9.1
+version: 0.9.2
 api: "0.7"
 icon: lightbulb          # must be from Tessera's icon set; tools/check.py tells you if another name fits better
 maintainer: hahahnGit
