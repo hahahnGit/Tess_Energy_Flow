@@ -1,7 +1,10 @@
 # Changelog
 
+## 0.9.2 - 2026-12-13
+- Fix: every line under a version in this changelog is a bullet now, so the store index check passes. No change to the plugin itself.
+
 ## 0.9.1 - 2026-11-29
-Changes requested by the Tessera store review. Nothing changes in how the tile looks or works.
+- Changes requested by the Tessera store review. Nothing changes in how the tile looks or works.
 - Renamed to **Energy flow plus** (plugin and tile name in en.json, de.json and the README) so it no longer clashes with the listed Energy flow plugin.
 - The component is renamed so both plugins can be on one screen: folder `components/energy_flow_plus/`, namespace `esphome::energy_flow_plus`, class `EnergyFlowPlus`, key `energy_flow_plus:`, sensor ids `energy_flow_plus_*`, log tag `energy_flow_plus`.
 - Fix: the solar and grid symbols were missing, because two icon codepoints are not in Tessera's set. Now `solar-power` (0xF0A72) and `transmission-tower` (0xF0D3E).
